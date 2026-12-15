@@ -1,6 +1,8 @@
-# ShapeGrasp: Zero-Shot Object Manipulation with LLMs through Geometric Decomposition
+# ShapeGrasp: Zero-Shot Task-Oriented Grasping with Large Language Models through Geometric Decomposition
 
-[Project page](https://shapegrasp.github.io/) | [ShapeGrasp arXiv](https://arxiv.org/abs/2403.18062)
+**IROS 2024 (Oral)** · [Project page](https://shapegrasp.github.io/) · [arXiv](https://arxiv.org/abs/2403.18062)
+
+Samuel Li, Sarthak Bhagat, Joseph Campbell, Yaqi Xie, Woojun Kim, Katia Sycara, Simon Stepputtis
 
 ## Abstract
 
@@ -19,7 +21,7 @@ pip install openai==1.12.0
 pip install httpx==0.26.0
 ```
 
-You wil also need to install `TypeScript` via `npm`.
+You will also need to install `TypeScript` via `npm`.
 
 ## Getting Started
 
@@ -46,12 +48,12 @@ Intermediate geometric and semantic reasoning outputs are also provided.
 
 In case you find our work useful, consider citing:
 ```bibtex
-@article{Li2024ShapeGraspZT,
+@inproceedings{Li2024ShapeGraspZT,
   title={ShapeGrasp: Zero-Shot Task-Oriented Grasping with Large Language Models through Geometric Decomposition},
   author={Samuel Li and Sarthak Bhagat and Joseph Campbell and Yaqi Xie and Woojun Kim and Katia P. Sycara and Simon Stepputtis},
-  journal={2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  booktitle={2024 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
   year={2024},
-  pages={10527-10534},
+  pages={10527--10534}
 }
 ```
 
